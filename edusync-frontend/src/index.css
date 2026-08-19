@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer components {
+	.select-wrapper {
+		position: relative;
+		display: inline-block;
+		width: 100%;
+	}
+
+	/* Icon sizing helpers */
+	.icon-wrapper svg,
+	.inline svg,
+	.icon svg {
+		width: 1rem; /* 16px */
+		height: 1rem;
+		display: inline-block;
+		vertical-align: middle;
+	}
+
+	.icon-sm svg { width: 0.875rem; height: 0.875rem; }
+	.icon-md svg { width: 1.25rem; height: 1.25rem; }
+
+	.custom-select {
+		@apply w-full p-3 rounded-lg text-white;
+		background-color: #07203a; /* azul marino oscuro */
+		border: 1px solid #2b6cb0; /* azul claro para borde */
+		-webkit-appearance: none;
+		-moz-appearance: none;
+		appearance: none;
+		padding-right: 2.5rem; /* space for arrow */
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='%23AEE8FF' d='M5.5 7.5l4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+		background-repeat: no-repeat;
+		background-position: right 0.75rem center;
+		background-size: 1rem;
+		transition: box-shadow .15s ease, transform .08s ease;
+	}
+
+	.custom-select:focus {
+		@apply outline-none;
+		box-shadow: 0 8px 28px rgba(2,24,52,0.6);
+		border-color: #7dd3fc; /* azul claro al enfocar */
+		transform: translateY(-1px);
+	}
+
+	/* small variant */
+	.custom-select-sm {
+		@apply p-2 text-sm rounded-md;
+	}
+
+	/* make sure native arrow is hidden on Windows/IE */
+	select::-ms-expand {
+		display: none;
+	}
+}

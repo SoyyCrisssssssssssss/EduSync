@@ -1,0 +1,67 @@
+# =========================
+# EDUSYNC - GITIGNORE
+# =========================
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# =========================
+# BACKEND
+# =========================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# =========================
+# FRONTEND
+# =========================
+
+# Node
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Vite
+dist/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+
+Thumbs.db
+.DS_Store
